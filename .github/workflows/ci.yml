@@ -15,4 +15,4 @@ permissions:
 
 jobs:
   CI:
-    uses: beam-bots/.github/.github/workflows/docs-ci.yml@981da88c9791052ac8a72277616d9d5e95ca99f8 # main
+    uses: beam-bots/.github/.github/workflows/docs-ci.yml@ae8bff88c982df8f0c64981601d8d3731df8b4f4 # main
